@@ -138,6 +138,7 @@ install_brew_packages() {
         graphviz \
         terraform \
         fnm \
+        pnpm \
         neofetch \
         kubernetes-cli \
         minikube \
